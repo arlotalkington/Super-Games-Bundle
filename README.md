@@ -10,7 +10,7 @@ Grab the latest release here:
 ## Downloads
 
 - 📦 [Super Game Pack (prebuilt zip)](https://github.com/arlotalkington/Super-Games-Bundle/releases/download/1.0.0/Super_Game_Pack.zip)  
-- 💾 [Source Code (GitHub)](https://github.com/arlotalkington/Super-Games-Bundle/archive/refs/heads/main.zip)
+- 💾 [Source Code (GitHub)](https://github.com/arlotalkington/Super-Games-Bundle/releases/download/1.0.0/Super_Game_Pack_Source.zip)
 
 Unzip and enjoy the games!
 
